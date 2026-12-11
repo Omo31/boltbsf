@@ -6,21 +6,24 @@
 - Core flow: customers request custom quotes → admins respond → accepted quotes become orders.
 - Exploring conversion to multi-tenant model where each business (tenant) has isolated catalog, services, delivery zones, settings, staff, quotes, and orders.
 - Customers should only see data belonging to their business/tenant.
+- App renamed to **Foodstuffs** (browser tab title and sidebar brand updated).
 
 ## Brand personality & voice
 
-- Not yet established; no brand or tone guidance inferred from current context.
+- Not yet established beyond the new name; no tone guidance inferred.
 
 ## Visual design & UX direction
 
 - No specific visual or UX direction inferred yet.
-- User has expressed a strong preference for real content over placeholders (no placeholder values or images).
+- Strong preference for real content over placeholders (no placeholder values or images).
+- Favicon may need redesign to align with the new "Foodstuffs" name (user has not confirmed).
 
 ## Decisions, constraints & rationale
 
 - Framework: Vite + React.
+- App name: Foodstuffs.
 - No placeholder values or images — app should use real data and assets.
-- Multi-tenant conversion is feasible given existing RFQ flow; recommended staged approach:
+- Multi-tenant conversion is feasible; recommended staged approach:
   1. Separate data by tenant across all data areas (database-level enforcement).
   2. Add self-serve business onboarding and setup.
 - Rationale: access rules and data isolation are the riskiest part; separating data first reduces risk before adding onboarding flows.
@@ -32,3 +35,4 @@
 - Tenant onboarding and signup flow design not yet discussed.
 - Authentication and role model across tenants (super-admin, tenant admin, tenant staff, customer) not yet defined.
 - Whether existing schema already has any tenant-like concepts or needs full restructuring.
+- Whether the favicon/brand icon should be redesigned to match the Foodstuffs name.

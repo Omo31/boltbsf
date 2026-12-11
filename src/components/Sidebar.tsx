@@ -26,7 +26,7 @@ export function Sidebar({ items }: SidebarProps) {
   return (
     <aside className={`sidebar ${collapsed ? 'sidebar--collapsed' : ''}`}>
       <div className="sidebar__header">
-        {!collapsed && <span className="sidebar__brand">BeautifulSoup&Foods</span>}
+        {!collapsed && <span className="sidebar__brand">Foodstuffs</span>}
         <button
           className="sidebar__toggle"
           onClick={() => setCollapsed((c) => !c)}
